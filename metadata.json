@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Stylist AI",
+  "description": "An AI-powered personal stylist that analyzes your clothing items and generates complete outfit options (Casual, Business, Night Out) with image editing capabilities.",
+  "requestFramePermissions": []
+}
